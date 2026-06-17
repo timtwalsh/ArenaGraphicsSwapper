@@ -1,0 +1,11 @@
+## Interface: 110002
+## Title: Arena Graphics Swapper
+## Notes: Automatically adjusts graphics settings for optimal visibility and FPS in arenas.
+## Author: Antigravity
+## Version: 1.0.0
+## SavedVariables: ArenaGraphicsSwapperDB
+
+Data\Defaults.lua
+Core\Events.lua
+UI\OptionsPanel.lua
+ArenaGraphicsSwapper.lua

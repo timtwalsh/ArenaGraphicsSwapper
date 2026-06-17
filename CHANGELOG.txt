@@ -1,0 +1,4 @@
+v1.0.0
+- Initial Release
+- Modularized codebase to match auccy structure
+- Added new native-looking UI mimicking default WoW graphics options
