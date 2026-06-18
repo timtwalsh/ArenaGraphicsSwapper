@@ -1,8 +1,11 @@
 ## Interface: 110002
+## Interface-Retail: 110002
+## Interface-BCC: 20504
+## Interface-MoP: 50400
+## Author: walsh#11465, Walshie on Dreamscythe
 ## Title: Arena Graphics Swapper
 ## Notes: Automatically adjusts graphics settings for optimal visibility and FPS in arenas.
-## Author: Antigravity
-## Version: 1.0.0
+## Version: 1.0.1
 ## SavedVariables: ArenaGraphicsSwapperDB
 
 Data\Defaults.lua
